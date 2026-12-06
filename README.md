@@ -26,7 +26,6 @@ A multi-page static clothing website for **Offbeat Streetwear**, developed as pa
 - External CSS stylesheet used for all pages.
 
 ## Project Files
-
 - `index.html` – Home page
 - `products.html` – Products page
 - `about.html` – About Us page
@@ -34,7 +33,7 @@ A multi-page static clothing website for **Offbeat Streetwear**, developed as pa
 - `style.css` – Website styling
 
 ## Group Members
-
+BS(SE)-1C
 1. MUHAMMAD AAYAN ALI (26F-3114)
 2. NOOR UL AIN (26F-3118)
 3. AREESHA MARYAM (26F-3111)
