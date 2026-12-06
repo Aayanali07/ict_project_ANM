@@ -1,25 +1,41 @@
 # Offbeat Streetwear Website
 
-This is a simple four-page static clothing website made for a first-semester ICT project.
+## Project Description
 
-## Pages
-- `index.html` - Home page
-- `products.html` - Products page
-- `about.html` - About page
-- `contact.html` - Contact page
+A multi-page static clothing website for **Offbeat Streetwear**, developed as part of a first-semester Software Engineering project at FAST-NUCES. The website presents a streetwear clothing brand with a simple black-and-white design. It includes a home page, product collection, brand information, and contact details.
 
-## Technologies
-- HTML5
-- CSS3
+## Website Pages & Structure
 
-No JavaScript is used. All pages use the external stylesheet `style.css`.
+- **Home (`index.html`):** Introduces the Offbeat Streetwear brand and displays the main welcome section.
+- **Products (`products.html`):** Displays the clothing collection with product pictures, names, and prices. Customers can use the contact option to place an order.
+- **About Us (`about.html`):** Provides information about the brand.
+- **Contact Us (`contact.html`):** Displays contact information and a contact form for customer inquiries.
 
-## How to open
-1. Extract the ZIP file.
-2. Open the `Offbeat-Streetwear` folder in Visual Studio Code.
-3. Open `index.html` in a browser (or use the Live Server extension if it is already installed).
+## Technologies Used
 
-## Note
-The contact form is only a visual example. A static HTML/CSS website cannot send or store messages by itself. Product photographs are loaded from Unsplash, so an internet connection is needed to display them.
+- **HTML5:** Used to create the structure and content of all website pages.
+- **CSS3:** Used for page layouts, colours, fonts, spacing, and overall website design.
 
-The brand name, products, prices and contact details are fictional sample content.
+## Project Features
+
+- Four separate website pages.
+- Simple black-and-white streetwear design.
+- Product collection with pictures and prices.
+- Contact option for product orders.
+- Navigation links between pages.
+- External CSS stylesheet used for all pages.
+
+## Project Files
+
+- `index.html` – Home page
+- `products.html` – Products page
+- `about.html` – About Us page
+- `contact.html` – Contact Us page
+- `style.css` – Website styling
+
+## Group Members
+
+1. MUHAMMAD AAYAN ALI (26F-3114)
+2. NOOR UL AIN (26F-3118)
+3. AREESHA MARYAM (26F-3111)
+
